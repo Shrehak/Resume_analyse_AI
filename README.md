@@ -18,7 +18,7 @@ The system extracts key information from resumes and matches them against predef
 
 ## ⚙️ How It Works
 
-1. User uploads a resume (PDF)
+1. User uploads a resume of type PDF
 2. Resume text is extracted and cleaned
 3. Skills and relevant keywords are identified using NLP
 4. Resume content is compared against predefined job roles
